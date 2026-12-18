@@ -36,9 +36,9 @@ The **on-premises database operations market** (monitoring, backup automation, f
 
 ---
 
-## 🔧 Open-Source GitHub Projects (Sorted by Stars ↓)
+## 🔧 Open-Source GitHub Projects (Sorted by GitHub_Stars ↓)
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Netdata](https://github.com/netdata/netdata)** | [![GitHub Repo stars](https://img.shields.io/github/stars/netdata/netdata?style=social)](https://github.com/netdata/netdata/stargazers) **81,942** | Full-stack observability with per-second metrics, ML anomaly detection, auto-detects SQL Server, MySQL, PostgreSQL, MongoDB, Redis, CockroachDB, Oracle (via ODBC). Zero-config real-time monitoring. |
 | **[Zabbix](https://github.com/zabbix/zabbix)** | [![GitHub Repo stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social)](https://github.com/zabbix/zabbix/stargazers) **6,696** | Most complete out-of-the-box open-source monitoring platform — native database templates for Oracle, MySQL, PostgreSQL, SQL Server, MongoDB, MariaDB without external exporters. ODBC extends coverage. Agent-based/agentless with proxy architecture. |
@@ -49,14 +49,14 @@ The **on-premises database operations market** (monitoring, backup automation, f
 
 ### ➕ Additional Strong Open-Source Options
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Prometheus + Grafana](https://github.com/prometheus/prometheus)** | [![GitHub Repo stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social)](https://github.com/prometheus/prometheus/stargazers) **58,000+** | Default cloud-native monitoring stack; exporter ecosystem covers Oracle, MySQL, PostgreSQL, MongoDB, SQL Server, Cassandra, Redis, Elasticsearch, and any database with an exporter. Vendor-neutral metrics with customizable dashboards. |
 | **[pgmetrics](https://github.com/rapidloop/pgmetrics)** | [![GitHub Repo stars](https://img.shields.io/github/stars/rapidloop/pgmetrics?style=social)](https://github.com/rapidloop/pgmetrics/stargazers) **1,200+** | One-shot snapshot tool (v1.19.0, Jan 2026) with **350+ metrics**, single binary, no PostgreSQL extension required, text/JSON/CSV output. Best for ad-hoc diagnostics and scripting. |
 | **[Nagios](https://github.com/NagiosEnterprises/nagioscore)** | [![GitHub Repo stars](https://img.shields.io/github/stars/NagiosEnterprises/nagioscore?style=social)](https://github.com/NagiosEnterprises/nagioscore/stargazers) **4,500+** | Established infrastructure monitoring with database check plugins. Best for legacy monitoring environments needing database checks within existing Nagios deployments. |
 | **[ClusterControl (Community)](https://github.com/severalnines/clustercontrol)** | [![GitHub Repo stars](https://img.shields.io/github/stars/severalnines/clustercontrol?style=social)](https://github.com/severalnines/clustercontrol/stargazers) **~200** | Database cluster automation with GUI, real-time monitoring, alerting, backup management, and recovery. Kubernetes + GitOps support for cloudnative-pg and MOCO operators. |
 
-> **Note:** Star counts fetched from GitHub API (Dec 2026). Badges link to each repo's stargazers page. Table sorted by star count descending.
+> **Note:** Stars_Counts fetched from GitHub API (Dec 2026). Badges link to each repo's stargazers page. Table sorted by Stars_Count descending.
 
 ---
 
